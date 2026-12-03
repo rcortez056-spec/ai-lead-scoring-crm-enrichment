@@ -12,4 +12,4 @@ An automated qualification engine that parses inbound inquiries, enriches firmog
 This architecture is deployed in production via Relevance AI and is backed by our commercial workflow execution engine.
 
 - **Developer Profile:** [github.com/rcortez056-spec](https://github.com/rcortez056-spec)
-- **Production Storefront:** [store.ramoncortezai.com](https://store.ramoncortezai.com)
+  
